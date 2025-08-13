@@ -1,0 +1,62 @@
+{
+  "name": "@jnslkj/xlsx-style",
+  "version": "0.8.15",
+  "author": "cfires/jnslkj<caofangzh@163.com>",
+  "description": "Excel (XLSB/XLSX/XLSM/XLS/XML) and ODS spreadsheet parser and writer (extended to enable read/write of cell formats with xlsx files).Fix xlsx-style@0.8.13 bugs (ods.js and cpexcel.js)",
+  "keywords": [
+    "excel",
+    "xls",
+    "xlsx",
+    "xlsb",
+    "xlsm",
+    "ods",
+    "office",
+    "spreadsheet"
+  ],
+  "bin": {
+    "xlsx": "./bin/xlsx.njs"
+  },
+  "main": "./xlsx",
+  "dependencies": {
+    "adler-32": "",
+    "cfb": ">=0.10.0",
+    "codepage": "~1.3.6",
+    "commander": "",
+    "crc-32": "",
+    "jszip": "^2.7.0",
+    "ssf": "~0.8.1"
+  },
+  "devDependencies": {
+    "cheerio": "^0.19.0",
+    "mocha": "",
+    "uglify-js": "",
+    "xlsjs": ""
+  },
+  "pnpm": {
+    "overrides": {
+      "lodash": ">=4.17.21",
+      "nth-check": ">=2.0.1",
+      "css-what": ">=2.1.3"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/cfires/xlsx-style.git"
+  },
+  "scripts": {
+    "pretest": "git submodule init && git submodule update",
+    "test": "make test"
+  },
+  "config": {
+    "blanket": {
+      "pattern": "xlsx.js"
+    }
+  },
+  "bugs": {
+    "url": "https://github.com/cfires/xlsx-style/issues"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=0.8"
+  }
+}

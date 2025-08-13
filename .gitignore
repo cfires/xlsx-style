@@ -1,0 +1,8 @@
+_site
+.c9revisions
+.DS_Store
+.jekyll-metadata
+*~
+*.tgz
+node_modules
+sauce_connect.log
