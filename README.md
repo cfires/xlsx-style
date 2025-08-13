@@ -3,10 +3,10 @@
 Parser and writer for various spreadsheet formats.  Pure-JS cleanroom implementation from official specifications and related documents.
 
 # About this fork
-**NOTE:** [This project](https://github.com/SheetJS/js-xlsx/tree/beta) is a fork of the original (and awesome) [SheetJS/xlsx](https://github.com/SheetJS/js-xlsx) project.
+**NOTE:** [This project](https://github.com/protobi/js-xlsx.git) is a fork of the original (and awesome) [SheetJS/xlsx](https://github.com/cfires/xlsx-style) project.
 It is extended to enable cell formats to be read from and written to .xlsx workbooks.
 The intent is to provide a temporary means of using these features in practice, and ultimately to merge this into the primary project.
-Report any issues to https://github.com/protobi/js-xlsx/issues.
+Report any issues to https://github.com/cfires/xlsx-style/issues.
 
 For those contributing to this fork:
 * `master` is the main branch, which follows the original repo to enable a future pull request.
@@ -35,22 +35,10 @@ Source: <http://git.io/xlsx>
 
 ## Installation
 
-With [npm](https://www.npmjs.org/package/xlsx-style):
+With [npm](https://www.npmjs.org/package/@jnslkj/xlsx-style):
 
 ```sh
-npm install xlsx-style --save
-```
-
-In the browser:
-
-```html
-<script lang="javascript" src="dist/xlsx.core.min.js"></script>
-```
-
-With [bower](http://bower.io/search/?q=js-xlsx):
-
-```sh
-bower install js-xlsx-style#beta
+npm install @jnslkj/xlsx-style --save
 ```
 
 CDNjs automatically pulls the latest version and makes all versions available at
